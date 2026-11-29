@@ -48,17 +48,18 @@ A structured, hands-on learning repository for mastering AWS Cloud Security, fro
 
 ## 📚 Table of Contents
 
+
 | # | Module | Key AWS Services |
 | :---: | :--- | :--- |
-| 01 | [Cloud Security Fundamentals](./01-Cloud-Security-Fundamentals/README.md) | Security Concepts, Cryptography, Access Control |
-| 02 | [AWS Security Foundations](./02-aws-security-foundations/README.md) | AWS Organizations, IAM, Account Security |
-| 03 | [Threat Detection and Continuous Monitoring](./03-threat-detection-and-continuous-monitoring/README.md) | GuardDuty, Security Hub, Inspector, Detective, CloudTrail |
-| 04 | [Incident Response](./04-incident-response/README.md) | Systems Manager, EventBridge, Lambda, CloudTrail |
-| 05 | [Infrastructure Security](./05-infrastructure-security/README.md) | VPC, Network Firewall, WAF, Shield, Route 53 |
-| 06 | [Identity and Access Management](./06-identity-and-access-management/README.md) | IAM, STS, Identity Center, Access Analyzer, SCPs |
-| 07 | [Data Protection](./07-data-protection/README.md) | KMS, CloudHSM, Macie, ACM, Secrets Manager |
-| 08 | [Security Foundations and Governance](./08-security-foundations-and-governance/README.md) | Config, Control Tower, Artifact, Audit Manager |
-| 09 | [Advanced AWS Security Architectures and Projects](./09-advanced-aws-security-architectures-and-projects/README.md) | Enterprise Security Architectures and Service Integrations |
+| 01 | [Cloud Security Fundamentals](./Cloud%20Security%20Fundamentals/README.md) | Security Concepts, Cryptography, Access Control |
+| 02 | [AWS Security Foundations](./AWS%20Security%20Foundations/README.md) | AWS Organizations, IAM, Account Security |
+| 03 | [Threat Detection and Continuous Monitoring](./Threat%20Detection%20and%20Continuous%20Monitoring/README.md) | GuardDuty, Security Hub, Inspector, Detective, CloudTrail |
+| 04 | [Incident Response](./Incident%20Response/README.md) | Systems Manager, EventBridge, Lambda, CloudTrail |
+| 05 | [Infrastructure Security](./Infrastructure%20Security/README.md) | VPC, Network Firewall, WAF, Shield, Route 53 |
+| 06 | [Identity and Access Management](./Identity%20and%20Access%20Management/README.md) | IAM, STS, Identity Center, Access Analyzer, SCPs |
+| 07 | [Data Protection](./Data%20Protection/README.md) | KMS, CloudHSM, Macie, ACM, Secrets Manager |
+| 08 | [Security Foundations and Governance](./Security%20Foundations%20and%20Governance/README.md) | Config, Control Tower, Artifact, Audit Manager |
+| 09 | [Advanced AWS Security Architectures and Projects](./Advanced%20AWS%20Security%20Architectures%20and%20Projects/README.md) | Enterprise Security Architectures and Service Integrations |
 
 ---
 
