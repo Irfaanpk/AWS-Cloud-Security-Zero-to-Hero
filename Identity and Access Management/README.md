@@ -1,5 +1,4 @@
-
-# 06. Identity and Access Management
+# Identity and Access Management
 
 ## Overview
 
