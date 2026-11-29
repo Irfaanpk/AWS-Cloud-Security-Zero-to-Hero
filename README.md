@@ -50,7 +50,7 @@ A structured, hands-on learning repository for mastering AWS Cloud Security, fro
 
 | # | Module | Key AWS Services |
 | :---: | :--- | :--- |
-| 01 | [Cloud Security Fundamentals](./01-cloud-security-fundamentals/README.md) | Security Concepts, Cryptography, Access Control |
+| 01 | [Cloud Security Fundamentals](./01-Cloud-Security-Fundamentals/README.md) | Security Concepts, Cryptography, Access Control |
 | 02 | [AWS Security Foundations](./02-aws-security-foundations/README.md) | AWS Organizations, IAM, Account Security |
 | 03 | [Threat Detection and Continuous Monitoring](./03-threat-detection-and-continuous-monitoring/README.md) | GuardDuty, Security Hub, Inspector, Detective, CloudTrail |
 | 04 | [Incident Response](./04-incident-response/README.md) | Systems Manager, EventBridge, Lambda, CloudTrail |
