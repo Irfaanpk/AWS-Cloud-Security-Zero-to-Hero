@@ -59,44 +59,6 @@ Each topic includes detailed explanations, architecture diagrams where useful, A
 
 ---
 
-<!-- ==================== LEARNING ROADMAP ==================== -->
-
-## Learning Roadmap
-
-<div align="center">
-
-| Modules | Curriculum Topics | Advanced Projects | Certification |
-| :---: | :---: | :---: | :---: |
-| **09** | **74** | **07** | **SCS-C03** |
-
-</div>
-
-```mermaid
-flowchart TD
-    A[Cloud Security Fundamentals] --> B[AWS Security Foundations]
-    B --> C[Threat Detection and Monitoring]
-    C --> D[Incident Response]
-    D --> E[Infrastructure Security]
-    E --> F[Identity and Access Management]
-    F --> G[Data Protection]
-    G --> H[Security Foundations and Governance]
-    H --> I[Advanced Architectures and Projects]
-
-    style A fill:#232F3E,color:#ffffff,stroke:#FF9900
-    style B fill:#232F3E,color:#ffffff,stroke:#FF9900
-    style C fill:#232F3E,color:#ffffff,stroke:#FF9900
-    style D fill:#232F3E,color:#ffffff,stroke:#FF9900
-    style E fill:#232F3E,color:#ffffff,stroke:#FF9900
-    style F fill:#232F3E,color:#ffffff,stroke:#FF9900
-    style G fill:#232F3E,color:#ffffff,stroke:#FF9900
-    style H fill:#232F3E,color:#ffffff,stroke:#FF9900
-    style I fill:#FF9900,color:#232F3E,stroke:#FF9900
-```
-
----
-
-<!-- ==================== COURSE CURRICULUM ==================== -->
-
 ## Course Curriculum
 
 | Module | Learning Path | Topics |
