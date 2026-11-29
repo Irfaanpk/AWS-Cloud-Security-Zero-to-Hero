@@ -96,12 +96,12 @@ This section introduces cloud security concepts, shared responsibility, security
 | :---: | :--- | :--- |
 | 1.1 | [Cloud Security Fundamentals](./Fundamentals/Cloud%20Security%20Fundamentals/) | Cloud security concepts, cloud service models, deployment models, shared responsibility model, and cloud security challenges |
 | 1.2 | [Core Security Principles](./Fundamentals/Core%20Security%20Principles/) | CIA triad, least privilege, defense in depth, Zero Trust, separation of duties, and security by design |
-| 1.3 | [Threats, Vulnerabilities, and Risk](./01-cloud-security-fundamentals/Threats%20Vulnerabilities%20and%20Risk/) | Threats, attack vectors, vulnerabilities, misconfigurations, risk assessment, and mitigation strategies |
-| 1.4 | [Cryptography Fundamentals](./01-cloud-security-fundamentals/Cryptography%20Fundamentals/) | Symmetric and asymmetric encryption, hashing, digital signatures, certificates, TLS, PKI, and key management |
-| 1.5 | [Identity and Access Concepts](./01-cloud-security-fundamentals/Identity%20and%20Access%20Concepts/) | Authentication, authorization, MFA, federation, RBAC, ABAC, and privileged access |
-| 1.6 | [Network Security Fundamentals](./01-cloud-security-fundamentals/Network%20Security%20Fundamentals/) | Network segmentation, firewalls, ingress and egress traffic, public and private networks, and access control |
-| 1.7 | [Monitoring and Incident Response Concepts](./01-cloud-security-fundamentals/Monitoring%20and%20Incident%20Response%20Concepts/) | Logging, monitoring, alerting, incident triage, containment, eradication, recovery, and forensics |
-| 1.8 | [Governance and Compliance Fundamentals](./01-cloud-security-fundamentals/Governance%20and%20Compliance%20Fundamentals/) | Security policies, standards, controls, risk management, audit evidence, compliance, and governance frameworks |
+| 1.3 | [Threats, Vulnerabilities, and Risk](./Fundamentals/Threats%20Vulnerabilities%20and%20Risk/) | Threats, attack vectors, vulnerabilities, misconfigurations, risk assessment, and mitigation strategies |
+| 1.4 | [Cryptography Fundamentals](./Fundamentals/Cryptography%20Fundamentals/) | Symmetric and asymmetric encryption, hashing, digital signatures, certificates, TLS, PKI, and key management |
+| 1.5 | [Identity and Access Concepts](./Fundamentals/Identity%20and%20Access%20Concepts/) | Authentication, authorization, MFA, federation, RBAC, ABAC, and privileged access |
+| 1.6 | [Network Security Fundamentals](./Fundamentals/Network%20Security%20Fundamentals/) | Network segmentation, firewalls, ingress and egress traffic, public and private networks, and access control |
+| 1.7 | [Monitoring and Incident Response Concepts](./Fundamentals/Monitoring%20and%20Incident%20Response%20Concepts/) | Logging, monitoring, alerting, incident triage, containment, eradication, recovery, and forensics |
+| 1.8 | [Governance and Compliance Fundamentals](./Fundamentals/Governance%20and%20Compliance%20Fundamentals/) | Security policies, standards, controls, risk management, audit evidence, compliance, and governance frameworks |
 
 </details>
 
